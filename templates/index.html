@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>Fresh From Farm</title>
+
+<link rel="stylesheet" href="/static/style.css">
+
+</head>
+
+<body>
+
+<div class="navbar">
+
+<h2>🌾 Fresh From Farm</h2>
+
+<form>
+
+<input type="text"
+name="search"
+placeholder="Search Products..."
+class="search">
+
+<button class="search-btn">
+
+Search
+
+</button>
+
+</form>
+
+<select class="city">
+
+<option>Select City</option>
+
+<option>Nagpur</option>
+
+<option>Pune</option>
+
+<option>Mumbai</option>
+
+<option>Nashik</option>
+
+</select>
+
+<a href="/cart">
+
+<button class="cart">
+
+🛒 Cart ({{count}})
+
+</button>
+
+</a>
+
+</div>
+
+
+
+<div class="hero">
+
+<h1>
+
+Fresh Fruits & Vegetables
+
+</h1>
+
+<p>
+
+Directly from farmers to your doorstep
+
+</p>
+
+<p>
+
+🎁 30% OFF ON FIRST ORDER
+
+</p>
+
+<button>
+
+Shop Now
+
+</button>
+
+</div>
+
+
+
+<h2 class="title">
+
+Fresh Products
+
+</h2>
+
+
+
+<div class="products">
+
+{% for product in products %}
+
+
+<div class="product-card">
+
+
+<img src="/static/images/{{product.image}}">
+
+
+<h3>
+
+{{product.name}}
+
+</h3>
+
+
+<p class="old">
+
+{{product.old}}
+
+</p>
+
+
+<p class="new">
+
+{{product.display_price}}
+
+</p>
+
+
+<a href="/add/{{product.name}}">
+
+
+<button>
+
+🛒 Add To Cart
+
+</button>
+
+
+</a>
+
+
+</div>
+
+
+{% endfor %}
+
+</div>
+
+
+
+
+<div class="about">
+
+
+<h2>
+
+About Us
+
+</h2>
+
+
+<p>
+
+Fresh From Farm connects farmers directly with customers.
+
+No middlemen.
+
+Affordable prices.
+
+Fast delivery.
+
+Support local farmers.
+
+</p>
+
+
+</div>
+
+
+
+<footer>
+
+© 2026 Fresh From Farm
+
+</footer>
+
+
+
+</body>
+
+</html>

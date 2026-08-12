@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+
+<link rel="stylesheet"
+
+href="/static/style.css">
+
+</head>
+
+<body>
+
+
+<h1 align="center">
+
+Shopping Cart
+
+</h1>
+
+
+{% for item in cart %}
+
+
+<div class="product-card">
+
+<img src="/static/images/{{item.image}}">
+
+
+<h3>
+
+{{item.name}}
+
+</h3>
+
+
+<p>
+
+{{item.display_price}}
+
+</p>
+
+
+</div>
+
+
+{% endfor %}
+
+
+
+<h2 align="center">
+
+Total = ₹{{total}}
+
+</h2>
+
+
+
+<center>
+
+<a href="/checkout">
+
+<button>
+
+Checkout
+
+</button>
+
+</a>
+
+</center>
+
+
+</body>
+
+</html>
